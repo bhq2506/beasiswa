@@ -107,10 +107,12 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .its-top{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding-block:14px}
 .its-logo{display:inline-flex;min-width:0}
 .its-logo img{height:44px;width:auto;max-width:min(300px,80vw);display:block;filter:brightness(0) invert(1)}
-.its-nav{display:flex;gap:4px;flex-wrap:wrap}
-.its-nav a{font-family:"Work Sans",var(--f-body);color:#fff;font-weight:600;font-size:.92rem;text-decoration:none;padding:8px 12px;border-bottom:3px solid transparent;white-space:nowrap}
-.its-nav a:hover{border-bottom-color:rgba(255,255,255,.5)}
-.its-nav a[aria-current="page"]{border-bottom-color:var(--its-yellow)}
+.its-nav{display:flex;gap:8px;flex-wrap:wrap}
+.its-nav a{font-family:"Work Sans",var(--f-body);color:#fff;font-weight:600;font-size:.9rem;text-decoration:none;padding:9px 16px;border:1.5px solid rgba(255,255,255,.55);border-radius:8px;white-space:nowrap;transition:background-color .15s,border-color .15s}
+.its-nav a:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.its-nav a[aria-current="page"]{background:var(--its-yellow);border-color:var(--its-yellow);color:var(--its-navy)}
+.its-nav a[aria-current="page"]:hover{background:#ffd165;border-color:#ffd165}
+@media (prefers-reduced-motion:reduce){.its-nav a{transition:none}}
 .its-nav a:focus-visible,.its-logo:focus-visible{outline:2px solid var(--its-yellow);outline-offset:2px}
 .its-title{display:grid;gap:10px;padding-block:44px 40px}
 .its-crumb{font-size:.85rem;color:rgba(255,255,255,.78)}
@@ -127,8 +129,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 <div class="its-bar" aria-hidden="true"></div>
 <header class="its-head">
   <div class="its-inner its-top">
-    <a class="its-logo" href="https://www.its.ac.id/sdmo/" target="_blank" rel="noopener"><img src="https://www.its.ac.id/sdmo/wp-content/uploads/sites/62/2026/09/LOGO-SUMBER-DAYA-MANUSIA-DAN-ORGANISASI-BIRU-TUA-LAMBANG-Horizontal-Stack-Up-Lock-Up.png" alt="Direktorat Sumber Daya Manusia dan Organisasi ITS" width="287" height="44"></a>
-    <nav class="its-nav" aria-label="Bagian situs"><a href="./" aria-current="page">Daftar Beasiswa PhD</a><a href="panduan/">Panduan Persiapan PhD</a></nav>
+    <a class="its-logo" href="https://www.its.ac.id/sdmo/beasiswa-persiapan-s3/"><img src="https://www.its.ac.id/sdmo/wp-content/uploads/sites/62/2026/09/LOGO-SUMBER-DAYA-MANUSIA-DAN-ORGANISASI-BIRU-TUA-LAMBANG-Horizontal-Stack-Up-Lock-Up.png" alt="Direktorat Sumber Daya Manusia dan Organisasi ITS" width="287" height="44"></a>
+    <nav class="its-nav" aria-label="Bagian situs"><a href="https://beasiswaphd.pages.dev/" aria-current="page">Daftar Beasiswa PhD</a><a href="https://beasiswaphd.pages.dev/panduan/">Panduan Persiapan PhD</a></nav>
   </div>
   <div class="its-inner its-title">
     <div class="its-crumb"><a href="https://www.its.ac.id/sdmo/" target="_blank" rel="noopener">SDMO ITS</a> / Beasiswa PhD</div>
